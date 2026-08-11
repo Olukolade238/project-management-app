@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ProjectManagementApp.BLL/ProjectManagementApp.BLL.csproj" />
+  <Project Path="ProjectManagementApp.DAL/ProjectManagementApp.DAL.csproj" />
+  <Project Path="ProjectManagementApp.Models/ProjectManagementApp.Models.csproj" />
+  <Project Path="ProjectManagementApp/ProjectManagementApp.csproj" />
+</Solution>
